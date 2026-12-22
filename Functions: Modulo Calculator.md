@@ -12,8 +12,11 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+<img width="850" height="197" alt="image" src="https://github.com/user-attachments/assets/5225d31d-59b4-4da6-afc2-d9553fcad6ac" />
+
 
 ## Output
+<img width="853" height="98" alt="image" src="https://github.com/user-attachments/assets/217e11d2-dd04-4f5c-9ba5-c8f7536b1eb0" />
 
 ## Result
+Thus, the Python program to find the modulo of two numbers using a function and % operator was executed successfully.
